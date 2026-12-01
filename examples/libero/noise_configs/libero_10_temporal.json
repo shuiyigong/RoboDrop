@@ -1,0 +1,9 @@
+{
+  "dataset_name": "libero_10_no_noops",
+  "output_repo_id": "libero_10_temporal",
+  "noise_type": "temporal",
+  "episode_fraction_per_task": 0.1,
+  "seed": 20260720,
+  "temporal_offset": 20,
+  "temporal_segment_fraction": 1.0
+}

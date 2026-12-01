@@ -1,0 +1,8 @@
+{
+  "dataset_name": "libero_goal_no_noops",
+  "output_repo_id": "libero_goal_action",
+  "noise_type": "action",
+  "episode_fraction_per_task": 0.1,
+  "seed": 20260720,
+  "action_std_multiplier": 0.25
+}
